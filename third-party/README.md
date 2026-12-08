@@ -7,3 +7,5 @@ To add one, append a row: repository link, then one line on what it is good for.
 | Repository | What it's for |
 | --- | --- |
 | [anthropics/skills](https://github.com/anthropics/skills) | Anthropic's official example skills (documents, design, dev tooling). |
+| [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail) | Steers coding agents toward the smallest change that fully solves the task. |
+| [janestreet/agent_skills](https://github.com/janestreet/agent_skills/tree/master/socratic-tutor) | `socratic-tutor`: question-driven tutoring that tracks progress until you master a topic. |
