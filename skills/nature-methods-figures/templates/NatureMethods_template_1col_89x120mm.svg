@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8" standalone="no"?>
 <!-- Nature Methods figure template, one column 89 x 120 mm. Page = printed size (1 user unit = 1 mm). Placeholders in [brackets], ids ph-*.
-     Before export: hide layers 80 and 90, then File > Save a Copy > PDF, Embed fonts. -->
+     Before export: set style="display:none" on layer-frames and layer-ref, then export with the Inkscape CLI (SKILL.md step 7). -->
 <svg xmlns="http://www.w3.org/2000/svg"
      xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
      xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
@@ -22,9 +22,7 @@
     <linearGradient id="swatch-orange" inkscape:swatch="solid" inkscape:label="Orange #E69F00"><stop style="stop-color:#E69F00;stop-opacity:1" offset="0"/></linearGradient>
     <linearGradient id="swatch-sky-blue" inkscape:swatch="solid" inkscape:label="Sky blue #56B4E9"><stop style="stop-color:#56B4E9;stop-opacity:1" offset="0"/></linearGradient>
     <linearGradient id="swatch-bluish-green" inkscape:swatch="solid" inkscape:label="Bluish green #009E73"><stop style="stop-color:#009E73;stop-opacity:1" offset="0"/></linearGradient>
-    <linearGradient id="swatch-yellow" inkscape:swatch="solid" inkscape:label="Yellow #F0E442"><stop style="stop-color:#F0E442;stop-opacity:1" offset="0"/></linearGradient>
     <linearGradient id="swatch-blue" inkscape:swatch="solid" inkscape:label="Blue #0072B2"><stop style="stop-color:#0072B2;stop-opacity:1" offset="0"/></linearGradient>
-    <linearGradient id="swatch-vermillion" inkscape:swatch="solid" inkscape:label="Vermillion #D55E00"><stop style="stop-color:#D55E00;stop-opacity:1" offset="0"/></linearGradient>
     <linearGradient id="swatch-reddish-purple" inkscape:swatch="solid" inkscape:label="Reddish purple #CC79A7"><stop style="stop-color:#CC79A7;stop-opacity:1" offset="0"/></linearGradient>
   </defs>
   <g inkscape:groupmode="layer" id="layer-images" inkscape:label="10 Images (embedded rasters, 300 dpi or more)">
@@ -44,7 +42,7 @@
     <path id="path17" inkscape:label="x tick" style="fill:none;stroke:#000000;stroke-width:0.1764;stroke-linecap:butt;stroke-linejoin:miter" d="M 32.875,47.000 L 32.875,48.000"/>
     <path id="path19" inkscape:label="y tick" style="fill:none;stroke:#000000;stroke-width:0.1764;stroke-linecap:butt;stroke-linejoin:miter" d="M 9.000,7.000 L 10.000,7.000"/>
     <path id="path21" inkscape:label="x tick" style="fill:none;stroke:#000000;stroke-width:0.1764;stroke-linecap:butt;stroke-linejoin:miter" d="M 40.500,47.000 L 40.500,48.000"/>
-    <path id="path23" inkscape:label="PLACEHOLDER data [Galaxy-API code] (1 pt)" style="fill:none;stroke:#0072B2;stroke-width:0.3528;stroke-linecap:butt;stroke-linejoin:miter" d="M 10.000,38.200 L 17.625,31.000 L 25.250,23.800 L 32.875,19.000 L 40.500,16.600"/>
+    <path id="path23" inkscape:label="PLACEHOLDER data [Condition 1] (1 pt)" style="fill:none;stroke:#0072B2;stroke-width:0.3528;stroke-linecap:butt;stroke-linejoin:miter" d="M 10.000,38.200 L 17.625,31.000 L 25.250,23.800 L 32.875,19.000 L 40.500,16.600"/>
     <path id="path24" inkscape:label="error bar (0.5 pt)" style="fill:none;stroke:#0072B2;stroke-width:0.1764;stroke-linecap:butt;stroke-linejoin:miter" d="M 10.000,36.200 L 10.000,40.200"/>
     <path id="path25" style="fill:none;stroke:#0072B2;stroke-width:0.1764;stroke-linecap:butt;stroke-linejoin:miter" d="M 9.600,36.200 L 10.400,36.200"/>
     <path id="path26" style="fill:none;stroke:#0072B2;stroke-width:0.1764;stroke-linecap:butt;stroke-linejoin:miter" d="M 9.600,40.200 L 10.400,40.200"/>
@@ -65,15 +63,15 @@
     <path id="path41" style="fill:none;stroke:#0072B2;stroke-width:0.1764;stroke-linecap:butt;stroke-linejoin:miter" d="M 40.100,14.600 L 40.900,14.600"/>
     <path id="path42" style="fill:none;stroke:#0072B2;stroke-width:0.1764;stroke-linecap:butt;stroke-linejoin:miter" d="M 40.100,18.600 L 40.900,18.600"/>
     <circle id="circle43" style="fill:#0072B2;stroke:none" cx="40.500" cy="16.600" r="0.55"/>
-    <path id="path44" inkscape:label="PLACEHOLDER data [Open-ended code] (1 pt)" style="fill:none;stroke:#E69F00;stroke-width:0.3528;stroke-linecap:butt;stroke-linejoin:miter" d="M 10.000,41.000 L 17.625,35.800 L 25.250,31.000 L 32.875,27.000 L 40.500,25.000"/>
+    <path id="path44" inkscape:label="PLACEHOLDER data [Condition 2] (1 pt)" style="fill:none;stroke:#E69F00;stroke-width:0.3528;stroke-linecap:butt;stroke-linejoin:miter" d="M 10.000,41.000 L 17.625,35.800 L 25.250,31.000 L 32.875,27.000 L 40.500,25.000"/>
     <circle id="circle45" style="fill:#E69F00;stroke:none" cx="10.000" cy="41.000" r="0.55"/>
     <circle id="circle46" style="fill:#E69F00;stroke:none" cx="17.625" cy="35.800" r="0.55"/>
     <circle id="circle47" style="fill:#E69F00;stroke:none" cx="25.250" cy="31.000" r="0.55"/>
     <circle id="circle48" style="fill:#E69F00;stroke:none" cx="32.875" cy="27.000" r="0.55"/>
     <circle id="circle49" style="fill:#E69F00;stroke:none" cx="40.500" cy="25.000" r="0.55"/>
-    <path id="path50" inkscape:label="key swatch [Galaxy-API code]" style="fill:none;stroke:#0072B2;stroke-width:0.3528;stroke-linecap:butt;stroke-linejoin:miter" d="M 12.000,8.800 L 15.500,8.800"/>
+    <path id="path50" inkscape:label="key swatch [Condition 1]" style="fill:none;stroke:#0072B2;stroke-width:0.3528;stroke-linecap:butt;stroke-linejoin:miter" d="M 12.000,8.800 L 15.500,8.800"/>
     <circle id="circle51" style="fill:#0072B2;stroke:none" cx="13.750" cy="8.800" r="0.55"/>
-    <path id="path52" inkscape:label="key swatch [Open-ended code]" style="fill:none;stroke:#E69F00;stroke-width:0.3528;stroke-linecap:butt;stroke-linejoin:miter" d="M 12.000,11.800 L 15.500,11.800"/>
+    <path id="path52" inkscape:label="key swatch [Condition 2]" style="fill:none;stroke:#E69F00;stroke-width:0.3528;stroke-linecap:butt;stroke-linejoin:miter" d="M 12.000,11.800 L 15.500,11.800"/>
     <circle id="circle53" style="fill:#E69F00;stroke:none" cx="13.750" cy="11.800" r="0.55"/>
     </g>
   </g>
@@ -104,9 +102,9 @@
     <text xml:space="preserve" id="text22" inkscape:label="PLACEHOLDER x tick label (6 pt)" style="font-size:2.1167px;line-height:1.25;font-family:Arial;-inkscape-font-specification:'Arial';font-weight:normal;text-anchor:middle;text-align:center;fill:#000000;stroke:none" x="40.500" y="50.120">100</text>
     <text xml:space="preserve" id="ph-a-xtitle" inkscape:label="PLACEHOLDER x-axis title (7 pt)" style="font-size:2.4694px;line-height:1.25;font-family:Arial;-inkscape-font-specification:'Arial';font-weight:normal;text-anchor:middle;text-align:center;fill:#000000;stroke:none" x="25.250" y="53.400">[X-axis title (unit)]</text>
     <text xml:space="preserve" id="ph-a-ytitle" inkscape:label="PLACEHOLDER y-axis title (7 pt)" style="font-size:2.4694px;line-height:1.25;font-family:Arial;-inkscape-font-specification:'Arial';font-weight:normal;text-anchor:middle;text-align:center;fill:#000000;stroke:none" x="-27.000" y="3.900" transform="rotate(-90)">[Y-axis title (unit)]</text>
-    <text xml:space="preserve" id="ph-a-key1" inkscape:label="PLACEHOLDER key entry (7 pt, black text)" style="font-size:2.4694px;line-height:1.25;font-family:Arial;-inkscape-font-specification:'Arial';font-weight:normal;text-anchor:start;text-align:start;fill:#000000;stroke:none" x="16.300" y="9.560">[Galaxy-API code]</text>
-    <text xml:space="preserve" id="ph-a-key2" inkscape:label="PLACEHOLDER key entry (7 pt, black text)" style="font-size:2.4694px;line-height:1.25;font-family:Arial;-inkscape-font-specification:'Arial';font-weight:normal;text-anchor:start;text-align:start;fill:#000000;stroke:none" x="16.300" y="12.560">[Open-ended code]</text>
-    <text xml:space="preserve" id="ph-a-n" inkscape:label="PLACEHOLDER n annotation (6 pt)" style="font-size:2.1167px;line-height:1.25;font-family:Arial;-inkscape-font-specification:'Arial';font-weight:normal;text-anchor:end;text-align:end;fill:#000000;stroke:none" x="40.500" y="45.500">[n = 150 runs]</text>
+    <text xml:space="preserve" id="ph-a-key1" inkscape:label="PLACEHOLDER key entry (7 pt, black text)" style="font-size:2.4694px;line-height:1.25;font-family:Arial;-inkscape-font-specification:'Arial';font-weight:normal;text-anchor:start;text-align:start;fill:#000000;stroke:none" x="16.300" y="9.560">[Condition 1]</text>
+    <text xml:space="preserve" id="ph-a-key2" inkscape:label="PLACEHOLDER key entry (7 pt, black text)" style="font-size:2.4694px;line-height:1.25;font-family:Arial;-inkscape-font-specification:'Arial';font-weight:normal;text-anchor:start;text-align:start;fill:#000000;stroke:none" x="16.300" y="12.560">[Condition 2]</text>
+    <text xml:space="preserve" id="ph-a-n" inkscape:label="PLACEHOLDER n annotation (6 pt)" style="font-size:2.1167px;line-height:1.25;font-family:Arial;-inkscape-font-specification:'Arial';font-weight:normal;text-anchor:end;text-align:end;fill:#000000;stroke:none" x="40.500" y="45.500">[n = N]</text>
     </g>
     <g id="labels-b">
     <text xml:space="preserve" id="panel-letter-b" inkscape:label="Panel letter b (8 pt bold)" style="font-size:2.8222px;line-height:1.25;font-family:Arial;-inkscape-font-specification:'Arial Bold';font-weight:bold;text-anchor:start;text-align:start;fill:#000000;stroke:none" x="47.500" y="2.600">b</text>
@@ -143,9 +141,9 @@
   <g inkscape:groupmode="layer" id="layer-ref" inkscape:label="90 REFERENCE, off page (hide before export)" sodipodi:insensitive="true">
     <rect id="ref-bg" style="fill:#F7F7F7;stroke:#0099E5;stroke-width:0.2" x="99.000" y="0" width="122" height="172.300"/>
     <text xml:space="preserve" id="text68" style="font-size:3.8px;line-height:1.25;font-family:Arial;-inkscape-font-specification:'Arial Bold';font-weight:bold;text-anchor:start;text-align:start;fill:#000000;stroke:none" x="102.000" y="4.000">Nature Methods figure reference</text>
-    <text xml:space="preserve" id="text69" style="font-size:2.8px;line-height:1.25;font-family:Arial;-inkscape-font-specification:'Arial';font-weight:normal;text-anchor:start;text-align:start;fill:#000000;stroke:none" x="102.000" y="8.600">Off the page. Hide layers 80 and 90 before export.</text>
+    <text xml:space="preserve" id="text69" style="font-size:2.8px;line-height:1.25;font-family:Arial;-inkscape-font-specification:'Arial';font-weight:normal;text-anchor:start;text-align:start;fill:#000000;stroke:none" x="102.000" y="8.600">Off the page. Set display:none on layer-frames and layer-ref before export.</text>
     <text xml:space="preserve" id="text70" style="font-size:3.0px;line-height:1.25;font-family:Arial;-inkscape-font-specification:'Arial Bold';font-weight:bold;text-anchor:start;text-align:start;fill:#000000;stroke:none" x="102.000" y="14.500">Page</text>
-    <text xml:space="preserve" id="text71" style="font-size:2.8px;line-height:1.25;font-family:Arial;-inkscape-font-specification:'Arial';font-weight:normal;text-anchor:start;text-align:start;fill:#000000;stroke:none" x="102.000" y="18.900">One column 89 mm · two columns ≤ 180 mm · 1.5 columns 120 or 136 mm</text>
+    <text xml:space="preserve" id="text71" style="font-size:2.8px;line-height:1.25;font-family:Arial;-inkscape-font-specification:'Arial';font-weight:normal;text-anchor:start;text-align:start;fill:#000000;stroke:none" x="102.000" y="18.900">One column 89 mm · two columns ≤ 180 mm</text>
     <text xml:space="preserve" id="text72" style="font-size:2.8px;line-height:1.25;font-family:Arial;-inkscape-font-specification:'Arial';font-weight:normal;text-anchor:start;text-align:start;fill:#000000;stroke:none" x="102.000" y="22.900">Height ≤ 170 mm, leaving room for the legend below</text>
     <text xml:space="preserve" id="text73" style="font-size:3.0px;line-height:1.25;font-family:Arial;-inkscape-font-specification:'Arial Bold';font-weight:bold;text-anchor:start;text-align:start;fill:#000000;stroke:none" x="102.000" y="28.400">Type: Arial or Helvetica, one font in every figure</text>
     <text xml:space="preserve" id="text74" style="font-size:2.8222px;line-height:1.25;font-family:Arial;-inkscape-font-specification:'Arial Bold';font-weight:bold;text-anchor:start;text-align:start;fill:#000000;stroke:none" x="102.000" y="32.800">a  b  c</text>
@@ -170,22 +168,18 @@
     <text xml:space="preserve" id="text93" style="font-size:2.8px;line-height:1.25;font-family:Arial;-inkscape-font-specification:'Arial';font-weight:normal;text-anchor:start;text-align:start;fill:#000000;stroke:none" x="133.000" y="75.700">0.25 pt: keylines, minor rules</text>
     <text xml:space="preserve" id="text94" style="font-size:3.0px;line-height:1.25;font-family:Arial;-inkscape-font-specification:'Arial Bold';font-weight:bold;text-anchor:start;text-align:start;fill:#000000;stroke:none" x="102.000" y="81.200">Colour: RGB, no red–green pairs, no coloured text</text>
     <rect id="rect95" style="fill:#0072B2;stroke:none" x="102.000" y="83.000" width="6.000" height="3.200"/>
-    <text xml:space="preserve" id="text96" style="font-size:2.8px;line-height:1.25;font-family:Arial;-inkscape-font-specification:'Arial';font-weight:normal;text-anchor:start;text-align:start;fill:#000000;stroke:none" x="110.000" y="85.600">[Galaxy-API code]  Blue #0072B2</text>
+    <text xml:space="preserve" id="text96" style="font-size:2.8px;line-height:1.25;font-family:Arial;-inkscape-font-specification:'Arial';font-weight:normal;text-anchor:start;text-align:start;fill:#000000;stroke:none" x="110.000" y="85.600">[Condition 1]  Blue #0072B2</text>
     <rect id="rect97" style="fill:#E69F00;stroke:none" x="102.000" y="87.000" width="6.000" height="3.200"/>
-    <text xml:space="preserve" id="text98" style="font-size:2.8px;line-height:1.25;font-family:Arial;-inkscape-font-specification:'Arial';font-weight:normal;text-anchor:start;text-align:start;fill:#000000;stroke:none" x="110.000" y="89.600">[Open-ended code]  Orange #E69F00</text>
+    <text xml:space="preserve" id="text98" style="font-size:2.8px;line-height:1.25;font-family:Arial;-inkscape-font-specification:'Arial';font-weight:normal;text-anchor:start;text-align:start;fill:#000000;stroke:none" x="110.000" y="89.600">[Condition 2]  Orange #E69F00</text>
     <rect id="rect99" style="fill:#009E73;stroke:none" x="102.000" y="91.000" width="6.000" height="3.200"/>
-    <text xml:space="preserve" id="text100" style="font-size:2.8px;line-height:1.25;font-family:Arial;-inkscape-font-specification:'Arial';font-weight:normal;text-anchor:start;text-align:start;fill:#000000;stroke:none" x="110.000" y="93.600">[Model 1]  Bluish green #009E73</text>
+    <text xml:space="preserve" id="text100" style="font-size:2.8px;line-height:1.25;font-family:Arial;-inkscape-font-specification:'Arial';font-weight:normal;text-anchor:start;text-align:start;fill:#000000;stroke:none" x="110.000" y="93.600">[Condition 3]  Bluish green #009E73</text>
     <rect id="rect101" style="fill:#000000;stroke:none" x="102.000" y="95.000" width="6.000" height="3.200"/>
-    <text xml:space="preserve" id="text102" style="font-size:2.8px;line-height:1.25;font-family:Arial;-inkscape-font-specification:'Arial';font-weight:normal;text-anchor:start;text-align:start;fill:#000000;stroke:none" x="110.000" y="97.600">[Model 2]  Black #000000</text>
+    <text xml:space="preserve" id="text102" style="font-size:2.8px;line-height:1.25;font-family:Arial;-inkscape-font-specification:'Arial';font-weight:normal;text-anchor:start;text-align:start;fill:#000000;stroke:none" x="110.000" y="97.600">[Condition 4]  Black #000000</text>
     <rect id="rect103" style="fill:#CC79A7;stroke:none" x="102.000" y="99.000" width="6.000" height="3.200"/>
-    <text xml:space="preserve" id="text104" style="font-size:2.8px;line-height:1.25;font-family:Arial;-inkscape-font-specification:'Arial';font-weight:normal;text-anchor:start;text-align:start;fill:#000000;stroke:none" x="110.000" y="101.600">[Model 3]  Reddish purple #CC79A7</text>
+    <text xml:space="preserve" id="text104" style="font-size:2.8px;line-height:1.25;font-family:Arial;-inkscape-font-specification:'Arial';font-weight:normal;text-anchor:start;text-align:start;fill:#000000;stroke:none" x="110.000" y="101.600">[Condition 5]  Reddish purple #CC79A7</text>
     <rect id="rect105" style="fill:#56B4E9;stroke:none" x="102.000" y="103.000" width="6.000" height="3.200"/>
-    <text xml:space="preserve" id="text106" style="font-size:2.8px;line-height:1.25;font-family:Arial;-inkscape-font-specification:'Arial';font-weight:normal;text-anchor:start;text-align:start;fill:#000000;stroke:none" x="110.000" y="105.600">[Model 4]  Sky blue #56B4E9</text>
-    <rect id="rect107" style="fill:#000000;stroke:none" x="102.000" y="107.000" width="6.000" height="3.200"/>
-    <text xml:space="preserve" id="text108" style="font-size:2.8px;line-height:1.25;font-family:Arial;-inkscape-font-specification:'Arial';font-weight:normal;text-anchor:start;text-align:start;fill:#000000;stroke:none" x="110.000" y="109.600">Black #000000</text>
-    <rect id="rect109" style="fill:#F0E442;stroke:none" x="102.000" y="111.000" width="6.000" height="3.200"/>
-    <text xml:space="preserve" id="text110" style="font-size:2.8px;line-height:1.25;font-family:Arial;-inkscape-font-specification:'Arial';font-weight:normal;text-anchor:start;text-align:start;fill:#000000;stroke:none" x="110.000" y="113.600">Yellow #F0E442 (fills only; too light for lines)</text>
-    <text xml:space="preserve" id="text111" style="font-size:2.8px;line-height:1.25;font-family:Arial;-inkscape-font-specification:'Arial';font-weight:normal;text-anchor:start;text-align:start;fill:#000000;stroke:none" x="102.000" y="117.600">Palette: Wong, Nature Methods 8, 441 (2011). Also in Swatches.</text>
+    <text xml:space="preserve" id="text106" style="font-size:2.8px;line-height:1.25;font-family:Arial;-inkscape-font-specification:'Arial';font-weight:normal;text-anchor:start;text-align:start;fill:#000000;stroke:none" x="110.000" y="105.600">[Condition 6]  Sky blue #56B4E9</text>
+    <text xml:space="preserve" id="text111" style="font-size:2.8px;line-height:1.25;font-family:Arial;-inkscape-font-specification:'Arial';font-weight:normal;text-anchor:start;text-align:start;fill:#000000;stroke:none" x="102.000" y="117.600">Palette: Wong (2011), black replacing vermillion. Also in Swatches.</text>
     <text xml:space="preserve" id="text112" style="font-size:3.0px;line-height:1.25;font-family:Arial;-inkscape-font-specification:'Arial Bold';font-weight:bold;text-anchor:start;text-align:start;fill:#000000;stroke:none" x="102.000" y="123.100">Images</text>
     <text xml:space="preserve" id="text113" style="font-size:2.8px;line-height:1.25;font-family:Arial;-inkscape-font-specification:'Arial';font-weight:normal;text-anchor:start;text-align:start;fill:#000000;stroke:none" x="102.000" y="127.500">≥ 300 dpi at printed size (450 best); embed, never upscale</text>
     <text xml:space="preserve" id="text114" style="font-size:2.8px;line-height:1.25;font-family:Arial;-inkscape-font-specification:'Arial';font-weight:normal;text-anchor:start;text-align:start;fill:#000000;stroke:none" x="102.000" y="131.500">px = width mm ÷ 25.4 × dpi</text>
@@ -193,8 +187,8 @@
     <text xml:space="preserve" id="text116" style="font-size:3.0px;line-height:1.25;font-family:Arial;-inkscape-font-specification:'Arial Bold';font-weight:bold;text-anchor:start;text-align:start;fill:#000000;stroke:none" x="102.000" y="141.000">Avoid</text>
     <text xml:space="preserve" id="text117" style="font-size:2.8px;line-height:1.25;font-family:Arial;-inkscape-font-specification:'Arial';font-weight:normal;text-anchor:start;text-align:start;fill:#000000;stroke:none" x="102.000" y="145.400">Gridlines, drop shadows, patterns, decorative icons, coloured text</text>
     <text xml:space="preserve" id="text118" style="font-size:3.0px;line-height:1.25;font-family:Arial;-inkscape-font-specification:'Arial Bold';font-weight:bold;text-anchor:start;text-align:start;fill:#000000;stroke:none" x="102.000" y="150.900">Export</text>
-    <text xml:space="preserve" id="text119" style="font-size:2.8px;line-height:1.25;font-family:Arial;-inkscape-font-specification:'Arial';font-weight:normal;text-anchor:start;text-align:start;fill:#000000;stroke:none" x="102.000" y="155.300">File ▸ Save a Copy ▸ PDF; Text: Embed fonts (never paths)</text>
-    <text xml:space="preserve" id="text120" style="font-size:2.8px;line-height:1.25;font-family:Arial;-inkscape-font-specification:'Arial';font-weight:normal;text-anchor:start;text-align:start;fill:#000000;stroke:none" x="102.000" y="159.300">Output page size: document's page; bleed 0; rasterize 450 dpi</text>
+    <text xml:space="preserve" id="text119" style="font-size:2.8px;line-height:1.25;font-family:Arial;-inkscape-font-specification:'Arial';font-weight:normal;text-anchor:start;text-align:start;fill:#000000;stroke:none" x="102.000" y="155.300">inkscape FigureN.svg --export-type=pdf --export-area-page</text>
+    <text xml:space="preserve" id="text120" style="font-size:2.8px;line-height:1.25;font-family:Arial;-inkscape-font-specification:'Arial';font-weight:normal;text-anchor:start;text-align:start;fill:#000000;stroke:none" x="102.000" y="159.300">--export-dpi=450; fonts embedded, text never paths</text>
     <text xml:space="preserve" id="text121" style="font-size:2.8px;line-height:1.25;font-family:Arial;-inkscape-font-specification:'Arial';font-weight:normal;text-anchor:start;text-align:start;fill:#000000;stroke:none" x="102.000" y="163.300">Check: pdfinfo width 252.28 pt; pdffonts: no Type 3</text>
     <text xml:space="preserve" id="text122" style="font-size:2.8px;line-height:1.25;font-family:Arial;-inkscape-font-specification:'Arial';font-weight:normal;text-anchor:start;text-align:start;fill:#000000;stroke:none" x="102.000" y="167.300">Placeholders are in [square brackets]; their ids start ph-</text>
   </g>

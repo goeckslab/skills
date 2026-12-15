@@ -2,6 +2,10 @@
 
 Skills written by the Goecks Lab.
 
+| Skill | Description |
+| --- | --- |
+| [nature-methods-figures](nature-methods-figures/) | Prepare, assemble, export and check Nature Methods manuscript figures from data using bundled Inkscape SVG templates. |
+
 Each skill lives in its own folder with a `SKILL.md` at the top level:
 
 ```

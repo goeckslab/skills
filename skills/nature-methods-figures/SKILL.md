@@ -1,5 +1,5 @@
 ---
-name: manuscript_figure
+name: nature-methods-figures
 description: Prepare, assemble, export and check Nature Methods manuscript figures from data using the bundled Inkscape SVG templates.
 ---
 
@@ -14,16 +14,12 @@ Sources consulted on **11 December 2026**:
 - [Nature Methods: AIP and formatting](https://www.nature.com/nmeth/submission-guidelines/aip-and-formatting)
 - [Nature research figure guide](https://research-figure-guide.nature.com/figures/building-and-exporting-figure-panels/)
 
-The full Methods page could not be retrieved because of a browser challenge;
-indexed excerpts confirm 180 mm maximum width, 300 dpi minimum, 5-7 pt standard
-labels, Symbol for Greek characters, and at most 10 Extended Data figures.
-This is not verification of every rule below. The fixed typography, palette and
-layout choices also include this skill's house style. The general Nature guide
-uses 183 mm for double-column figures and lists different Extended Data formats;
-these templates deliberately use the stricter 180 mm width. **Recheck the
-journal's current instructions before each new submission, especially Extended
-Data file formats.** A working PDF is not automatically an accepted Extended
-Data submission.
+The fixed typography, palette and layout choices also include this skill's
+house style. The general Nature guide uses 183 mm for double-column figures and
+lists different Extended Data formats; these templates deliberately use the
+stricter 180 mm width. **Recheck the journal's current instructions before each
+new submission, especially Extended Data file formats.** A working PDF is not
+automatically an accepted Extended Data submission.
 
 ## 0. Files
 
@@ -96,7 +92,10 @@ The page is the printed size; **1 SVG user unit = 1 mm**.
 Layer IDs: `layer-images`, `layer-plots`, `layer-schem`, `layer-bars` (scale bars
 and keylines), `layer-labels`, `layer-frames` (dashed frames and notes), and
 `layer-ref` (off-page reference card). Keep the last two in the master, but hide
-layers 80 and 90 before PDF export. Nothing hides or removes them automatically.
+them before PDF export (step 7). Nothing hides or removes them automatically.
+
+Do all work from the command line: edit the SVG as XML text and run Inkscape
+only through its CLI. Do not rely on Inkscape GUI dialogs.
 
 Slots are `(x, y, width, height)` in mm, with 6 mm gutters:
 
@@ -108,7 +107,7 @@ Slots are `(x, y, width, height)` in mm, with 6 mm gutters:
 Every plot area is 10 mm in from the left, 7 mm from the top, 1 mm from the right
 and 10 mm from the bottom. Align axes to these margins.
 
-Groups and IDs for slot `<x>`, accessible through Inkscape's object/XML tools:
+Groups and IDs for slot `<x>`, addressable by `id` in the SVG XML:
 
 - `labels-<x>`: `panel-letter-<x>` and `ph-<x>-title`.
 - `frames-<x>`: `slot-<x>` (slot geometry) and `plotarea-<x>`.
@@ -161,8 +160,9 @@ Set the exported page to the intended slot's exact dimensions, with the plot
 area margins in section 2. Configure fonts, line weights and colours explicitly
 to match section 1; no bundled code applies them automatically.
 
-Import the vector content into the working SVG at its original physical size.
-Position it within the assigned slot and verify axes alignment. Do not scale
+Copy the panel SVG's content into a `<g>` in `layer-plots` of the working SVG at
+its original physical size (1 user unit = 1 mm). Position it within the
+assigned slot and verify axes alignment. Do not scale
 the panel to fit: change its source dimensions and regenerate it instead.
 
 Plot rules:
@@ -184,9 +184,10 @@ Plot rules:
 
 ### Step 4. Images and screenshots
 
-Remove the image placeholder in the working copy. Import the image into
-`layer-images`, choose embedding rather than linking, and preserve its aspect
-ratio. Leave space for the panel letter/title and check the actual printed size.
+Remove the image placeholder in the working copy. Add an `<image>` element to
+`layer-images` with the file embedded as a base64 `data:` URI rather than a
+linked path, and preserve its aspect ratio. Leave space for the panel
+letter/title and check the actual printed size.
 
 Calculate effective resolution in both dimensions:
 `dpi = pixels / printed size in mm * 25.4`. Both must be at least 300 dpi.
@@ -224,13 +225,19 @@ convention. Inspect mixed-font text after export.
 
 ### Step 7. Assemble, export and check
 
-Save the editable master as `figures/FigureN.svg`. Hide layers 80 and 90, then
-use Inkscape's File > Save a Copy > PDF with:
+Save the editable master as `figures/FigureN.svg`. Hide the reference layers by
+setting `style="display:none"` on the `<g>` elements with `id="layer-frames"`
+and `id="layer-ref"` (replace any existing `style` attribute on them). Then
+export from the `figures/` directory:
 
-- Text output: **Embed fonts**, not text converted to paths.
-- Output page size: **document's page**.
-- Bleed: **0**.
-- Rasterization resolution: **450 dpi**; keep vector plots and text as vectors.
+```text
+inkscape FigureN.svg --export-type=pdf --export-area-page --export-dpi=450
+```
+
+This writes `FigureN.pdf` at the document's page size, with fonts embedded and
+text kept as text; do not add `--export-text-to-path`. Keep vector plots and
+text as vectors. To keep editing after export, remove `display:none` from the
+two layers again.
 
 Check manually in the master and exported PDF:
 
@@ -288,4 +295,4 @@ Identify pending checks explicitly; never claim a check that was not run.
 Keep edits in the working master, not the original template. Record assembly
 changes with the manuscript's figure sources. Changes to data marks must be
 made in the source analysis and regenerated, not drawn over in Inkscape.
-After every revision, repeat the export settings and checks in step 7.
+After every revision, repeat the export command and checks in step 7.
